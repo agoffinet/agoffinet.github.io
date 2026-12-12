@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/melissa.svg">
+    <title>Research</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: url('images/background.jpg') no-repeat 50 10/cover;
+            color: black;
+        }
+
+                /* Banner Styling */
+        .banner {
+            position: relative;
+            width: 100%;
+            height: 375px; /* Adjust as needed */
+            background: url('images/carson_pass.jpg') no-repeat;
+            background-size: cover;
+            background-position: 50% 41%; /* 50% from left, 30% from top */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        .footer {
+            width: 100%;
+            height: 200px; /* Adjust height as needed */
+            background: url('images/sand_mountain.jpg') no-repeat;
+            background-size: cover; /* Prevents excessive zoom */
+            background-position: 75% 29%; /* 50% from left, 30% from top */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        .banner h1 {
+            color: white;
+            position: relative; /* Makes it positionable */
+            top: -10px; /* Moves the text up by 10px */
+        }
+
+
+        /* Navbar Styling */
+        .navbar {
+    position: absolute;
+    bottom: 0; /* sticks to bottom of banner */
+    left: 0;
+    width: 100%;
+    background: rgba(22, 51, 54, 0.85);
+    padding: 15px 0;
+    text-align: center;
+    z-index: 10;
+
+    /* Font styling independent of banner's h1 */
+    font-size: 18px;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+}
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px 10%;
+        }
+
+        .content1 {
+                        margin: 40px 10%;
+            font-size: 20px;
+        }
+
+        .content .left {
+            width: 45%; /* Left column for paragraphs */
+        }
+
+        .content .right {
+            width: 45%;
+        }
+        
+        .content p {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .content a:link {
+  color: 	#246B73;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+        .content a:visited {
+    color: #246B73; /* Set it to the same blue as unvisited links */
+}
+        
+        .image img {
+            width: 100%; /* Ensure image fits container */
+            border-radius: 10px;
+        }
+
+        hr {
+  margin: 2em auto; /* centred margin */
+  height: 2px; /* thickness of the line */
+            width: 125px;
+  background-color: black; /* colour of the line */
+  border: none; /* no border */
+}
+        .text {
+  flex: 1 !important;
+}
+
+.research-projects li:not(:last-child) {
+    margin-bottom: 15px;
+}
+
+.research-images {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.research-images figure {
+    width: 90%;
+    margin: 0;
+}
+
+.research-images img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.research-images figcaption {
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+    margin-top: 8px;
+    color: #555;
+}
+
+.research-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px 30px;
+    margin: 25px 0 40px;
+}
+
+.research-nav a {
+    color: #26747B;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.research-nav a:hover {
+    text-decoration: underline;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+h2[id] {
+    scroll-margin-top: 25px;
+}
+
+@media only screen and (max-width: 768px) {
+
+    /* Banner and navigation */
+    .navbar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 12px 5px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        margin: 0;
+        padding: 0;
+        white-space: nowrap;
+    }
+
+    .banner h1 {
+        font-size: 42px;
+    }
+    .banner {
+    height: 250px;}
+
+    /* Main content */
+    .content1 {
+        margin: 30px 6%;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .content {
+        flex-direction: column;
+        margin: 30px 0;
+        gap: 25px;
+    }
+
+    .content .left,
+    .content .right {
+        width: 100%;
+    }
+
+    /* Always display text before photographs */
+    .content > div:has(.text) {
+        order: 1;
+    }
+
+    .content > div:has(.research-images) {
+        order: 2;
+    }
+
+    /* Photograph sizing */
+    .research-images figure {
+        width: 85%;
+        max-width: 350px;
+    }
+
+    /* Research section navigation */
+    .research-nav {
+        gap: 12px;
+        margin: 25px 0;
+    }
+
+    .research-nav a {
+        font-size: 16px;
+    }
+
+    /* Project list indentation */
+    .projects {
+        padding-left: 20px;
+    }
+}
+        
+    </style>
+</head>
+    
+    <body>
+
+    <div class="banner">
+        <h1>Research</h1> <!-- "About Me" text -->
+        <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="pubs.html">Publications</a>
+        <a href="about.html">About me</a>
+    </div>
+    </div>
+
+<div class="content1">
+        <p><i>Amongst animals, insects make up the vast majority of known diversity with beetles alone making up 25% of described animal species. They perform a range of ecological services, ranging from pollination to pest control to decomposition. However, they are generally in decline. My research strives to better understand the ecology and diversity of insects and the plants they utilize, how they interact with the world around them, and the factors that threaten them. As I am still relatively early on in my graduate career, these projects and questions will continue to evolve, but they reflect what I am actively thinking about/working on. </i></p>
+
+    <nav class="research-nav">
+        <a href="#ecology">Ecology & Environmental Change</a>
+        <a href="#conservation">Natural History & Conservation</a>
+        <a href="#prior">Previous Research</a>
+    </nav>
+
+    <div class="content">
+
+        <!-- Row 1: Paragraph | Photo -->
+        <div class="left">
+            <div class="text">
+            <h2 id="ecology">Ecology of Plants, Insects, and Environmental Change</h2>
+            <br>
+            <p>Both plants and insects have complex relationships with each other and the environments they live in. However, anthropogenic environmental change is throwing a wrench in these systems. My research goals are to understand how these relationships are responding in an increasingly changing world from a number of angles. Many, but not all, of the questions outlined below are being explored with the lycaenid <i>Plebejus melissa</i>.</p>
+            <br>
+            <h3>Projects and Research Questions</h3>
+            <br>
+            <ul class = "projects"> 
+                <li><b>Fine-Scale Intraspecific Phytochemical Variation</b></li>
+                <p>Untargeted LC-MS combined with sampling across environmental gradients are both being used to ask <b>How variable is a plant species' chemical profile across the landscape, at a fine scale at a high elevation montane site?</b></p> 
+                <li><b>Thermal Ecology and Insect Overwintering</b></li>
+                <p>It has been suspected that warming winters are a driver behind observed butterfly declines, however the mechanisms behind these declines are poorly understood. Through experimental manipulations, I am currently asking <b>How do warmer autumns impact diapausing egg survival through the spring?</b>, however I have plans to further investigate the impacts of both winter and summer heat events on insect fitness.</p>
+                <p></p>
+                <li><b>Impacts of Drought on Host Quality and Subsequent Impacts on Insect Fitness</b></li>
+                <p>How do warmer and/or drier conditions impact the quality of plants, both at a host and a nectar source level?</p>
+                <p>What is the impact of this variable quality on insect fitness across life stages?</p>
+                <li><b>Long-Term Population Trends and Monitoring</b></li>
+                <p>Butterflies are declining, especially in the west. I am using long-term monitoring data to look into potential climatic or environmental factors that are influencing local extirpations and declines. </p>
+            </ul>
+            <br>
+            <h3>Future Directions</h3>
+            <br>
+            <p><i>Some potential future directions I have been thinking of exploring in this area include ant-lycaenid interactions, host shifts, and oviposition choice. </i></p>
+        </div></div>
+        <div class="right">
+            <div class="research-images">
+                <figure>
+                    <img src="images/c_forceps.jpg" alt= "Plebejus melissa female being held in forceps" style="aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 25%;">
+                    <figcaption>
+                        Female <i>Plebejus melissa</i> in the field being collected for eggs.</figcaption></figure>
+                <figure>
+                    <img src="images/pygmycat.jpg" alt="Pygmy blue caterpillar under a microscope">
+                    <figcaption>
+                        Reared pygmy blue (<i>Brephidium exilis</i>) caterpillar feeding on <i>Salsola</i>. </figcaption></figure>
+                <figure>
+                    <img src="images/castle.jpg" alt="Montane research site" style="aspect-ratio: 4 / 3; object-fit: cover; object-position: center;">
+                    <figcaption>
+                        Montane research site in the Sierra Nevada where I am conducting my phytochemical variation study.</figcaption> </figure>
+           </div></div></div>
+        <hr>
+    <div class=content>
+        <div class="left">
+            <div class="research-images">
+                <figure>
+                    <img src="images/sandmountain.jpg" alt= "Habitat at Sand Mountain, Nevada">
+                    <figcaption>
+                        Habitat at Sand Mountain, near Fallon, Nevada, where I am conducting beetle surveying work.</figcaption></figure>
+                <figure>
+                    <img src="images/gomph.jpg" alt="Freshly emerged dragonfly being held">
+                    <figcaption>
+                        Freshly emerged dragonfly (Gomphidae) being held. </figcaption></figure>
+            </div> </div>
+        <div class="right">
+                <div class="text">
+                <h2 id="conservation">Biodiversity, Natural History, and Conservation</h2>
+                <br>
+                <p>Despite their known diversity and ecological importance, insects remain relatively understudied with regards to their distribution, natural history, and conservation status. Understanding these topics is especially important in the context of a changing world, as species are declining and disappearing before we know about them. In addition to my aforementioned ecological work, I am also interested in improving our understanding of understudied taxa and using this information to help inform their conservation.</p>
+                <br>
+                <h3>Projects and Research Questions</h3>
+                <br>
+                <ul class = "projects"> 
+                    <li><b>Endemic Beetle Rediscovery, Monitoring, and Conservation</b></li>
+                    <p>Sand Mountain, a Bureau of Land Management (BLM) managed site popular amongst off-highway vehicle enthusiasts, is home to a number of endemic insects, including several beetles, that are both poorly understood and infrequently seen. In fact, 5 endemic beetles have not been observed since the 1990s, classifying them as <a href="https://journaloflostspecies.org/index.php/jls/terminology">lost species</a>. Two of these species were previously petitioned to be listed under the Endangered Species Act, however the petition was denied in 2010 due to a lack of known information about them. I am working on both conducting surveys, assessing how OHV use is impacting them, and working with agencies and taxonomists to better understand these beetles and their conservation status.</p>  
+                    <li><b>Great Basin Odonate Diversity and Natural History</b></li>
+                    <p>The Natural History Museum, at the University of Nevada, Reno, is home to a historic odonate collection from primarily the Great Basin, collected in the 1990's. While mentoring undergraduates, I have been working on digitizing this collection and uploading these records to an online, accessible database. I am also planning to resurvey for select species of interest at sites across the Great Basin, to gain insight into the status of their populations approximately 30 years since their initial collection.</p>
+                </ul>
+                <br>
+                <h3>Future Directions</h3>
+                <br>
+                <p><i>Throughout my career, I am planning on utilizing my entomological training to work with understudied insects, through field surveys, museum collections, and collaborations.</i></p>
+            </div></div></div>
+        <hr>
+        <div class=content>
+            <div class="left">
+                <div class="text">
+                <h2 id="prior">Previous Research and Experiences</h2>
+                                 <br>
+                <p>Before arriving at the University of Nevada, Reno, I spent several years at the University of California, Davis, where I both earned my B.S. and took part in a number of research experiences that shaped my current research interests and directions.</p>
+                <br>
+                <ul class = "projects"> 
+                    <li><b>Chemical Ecology and Carpenter Bees</b></li>
+                    <p>In the <a href="https://sanramlab.org/">Ramirez Lab</a>, I worked primarily on the chemical ecology of the valley carpenter bee <i>Xylocopa sonorina</i>, investigating male sex pheromones. I collected mature males, dissected their large thoracic glands, extracted their volatiles, and analyzed them on a GC-MS. I then looked for potential signals of increased male quality that were being communicated by a male's pheromone blend. During my time in the lab, I also gained experience with coupled gas chromatography-electroantennography (GC-EAG), mark-recapture studies, and the collection and analysis of floral volatiles on a GC-MS.</p> 
+                    <li><b>Freshwater Macroinvertebrates and Impacts of a GM Mosquito</b></li>
+                    <p>The <a href="https://vectorgeneticslab.ucdavis.edu/">Vector Genetics Laboratory</a> is a member of the <a href="https://stopmalaria.org/">UCMI</a>, a collaborative effort between several universities investigating the use of genetic population modification technology to combat malaria. During my time in this lab, I contributed to research investigating potential ecological impacts of GM mosquitoes. I identified freshwater macroinvertebrates and mosquito larval predators using taxonomic keys, collected and identified local invertebrates, and developed a protocol to take z-stacked taxonomic mosquito images.</p>
+                    <li><b>Entomological Training</b></li>
+                    <p>In addition to the previous experiences, I also spent time identifying spiders using their morphological characters and taxonomic keys, and I took Dr. Ward's ENT 109 course, an intensive field entomology course involving the collection, curation, and identification of 200 insect families in the northern Sierra. </p>
+                </ul>
+            </div></div>
+            <div class="right">
+                <div class="research-images">
+                    <figure>
+                        <img src="images/xylodiss.jpg" alt= "Male carpenter bee being dissected">
+                        <figcaption>
+                            Male <i>Xylocopa sonorina</i> being dissected and processed for chemical analysis. </figcaption></figure>
+                    <figure>
+                        <img src="images/mygalomorph.jpg" alt="Large spider under a microscope">
+                        <figcaption>
+                            Spider belonging to the infraorder Mygalomorpha showcasing their characteristic parallel fang orientation </figcaption></figure>
+                </div> </div> </div>
+            </div>
+
+    
+    <footer class="footer">
+    </footer>
+    </body>
+</html>

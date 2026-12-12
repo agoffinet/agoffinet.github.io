@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/melissa.svg">
+    <title>About Me</title> 
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: url('images/background.jpg') no-repeat 50 10/cover;
+            color: black;
+        }
+
+
+               /* Banner Styling */
+        .banner {
+            position: relative;
+            width: 100%;
+            height: 375px; /* Adjust as needed */
+            background: url('images/carson_pass.jpg') no-repeat;
+            background-size: cover;
+            background-position: 50% 41%; /* 50% from left, 30% from top */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        .footer {
+            width: 100%;
+            height: 200px; /* Adjust height as needed */
+            background: url('images/sand_mountain.jpg') no-repeat;
+            background-size: cover; /* Prevents excessive zoom */
+            background-position: 75% 29%; /* 50% from left, 30% from top */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            font-weight: bold;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        .banner h1 {
+            color: white;
+            position: relative; /* Makes it positionable */
+            top: -10px; /* Moves the text up by 10px */
+        }
+
+        /* Navbar Styling */
+        .navbar {
+    position: absolute;
+    bottom: 0; /* sticks to bottom of banner */
+    left: 0;
+    width: 100%;
+    background: rgba(22, 51, 54, 0.85);
+    padding: 15px 0;
+    text-align: center;
+    z-index: 10;
+
+    /* Font styling independent of banner's h1 */
+    font-size: 18px;
+    font-weight: normal;
+    font-family: Arial, sans-serif;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+    /*    .navbar {
+             position: absolute;
+            top: 249px; /* Aligns navbar to the top of the banner */
+           /* width: 100%;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 15px 0;
+            text-align: center;
+            z-index: 10; 
+            position: absolute; 
+            bottom: 0;  
+            left: 0; */
+  /*  position: relative; /* not absolute 
+    margin-top: 300px;  /* same as .banner height 
+    width: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 15px 0;
+    text-align: center;
+    z-index: 10;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        .navbar a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Content Section */
+        .content {
+            display: flex;
+            justify-content: space-between;
+            margin: 40px 10%;
+        }
+
+        .content .left {
+            width: 45%; /* Left column for paragraphs */
+        }
+
+        .content .right {
+            width: 45%;
+        }
+
+        .content .right img {
+            width: 100%; /* Ensure the image fits the container */
+            border-radius: 10px;
+        }
+
+        .content p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+       .content a:link {
+  color: 	#246B73;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+        .content a:visited {
+    color: #246B73; /* Set it to the same blue as unvisited links */
+}
+
+.profile-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.profile-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: transparent;
+    color: #26747B;
+    border: 1px solid #26747B;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.2s;
+}
+
+.profile-links a:visited {
+    color: #26747B;
+}
+
+.profile-links a:hover {
+    background-color: #26747B;
+    color: white;
+    text-decoration: none;
+}
+
+.profile-links i {
+    font-size: 20px;
+}
+
+.research-images {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+}
+
+.research-images figure {
+    width: 65%;
+    margin: 0;
+}
+
+.research-images figure:nth-child(2) {
+    width: 55%;
+}
+
+.research-images img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+
+.research-images figcaption {
+    font-size: 14px;
+    line-height: 1.4;
+    text-align: center;
+    margin-top: 8px;
+    color: #555;
+}
+
+@media only screen and (max-width: 768px) {
+
+    .navbar {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        padding: 12px 5px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        margin: 0;
+        padding: 0;
+        white-space: nowrap;
+    }
+
+    .banner h1 {
+        font-size: 42px;
+    }
+
+    .content {
+        flex-direction: column;
+        margin: 30px 6%;
+        gap: 25px;
+    }
+
+    .content .left,
+    .content .right {
+        width: 100%;
+    }
+
+    .content p {
+        font-size: 16px;
+    }
+
+    .research-images figure {
+        width: 85%;
+        max-width: 350px;
+    }
+
+    .research-images figure:nth-child(2) {
+        width: 75%;
+        max-width: 300px;
+    }
+
+    .profile-links {
+        gap: 10px;
+    }
+
+    .profile-links a {
+        font-size: 14px;
+        padding: 8px 12px;
+    }
+
+    .banner {
+        height: 250px;}
+
+}
+    </style>
+</head>
+<body>
+
+    <div class="banner">
+        <h1>About Me</h1> <!-- "About Me" text -->
+        <div class="navbar">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="pubs.html">Publications</a>
+        <a href="about.html">About me</a>
+    </div>
+
+    </div>
+
+
+    <div class="content">
+        <div class="left">
+            <p>I am a PhD student in the <a href="https://www.unr.edu/eecb"> Ecology, Evolution, and Conservation Biology program</a> at the University of Nevada, Reno, where I am advised by <a href="https://sites.google.com/site/greatbasinbuglab/"> Dr. Matthew Forister</a> and <a href="https://www.lorarichards.com/"> Dr. Lora Richards</a>. </p>
+            <br>
+            <p>I started at UNR in the fall of 2025, where I am broadly studying how plants and insects interact with each other and the environment, especially in the context of global change. Previously, I completed my undergraduate degree at the University of California, Davis, where I was able to discover my love for research and develop my entomological skills, taking insects beyond a general fascination to something I can center my career around.</p>
+            <br>
+            <p>Besides my research projects and fieldwork, I also enjoy spending time outside, mainly looking for rare invertebrates and observing herptiles. I also like keeping and caring for exotic animals, including a number of tarantulas, and I spend my time collecting plants, such as orchids and carnivorous plants.</p>
+            <br>
+            <h3>Contact me</h3>
+                <br>
+            <p>Feel free to email me for any reason: <b>agoffinet[at]unr.edu</b></p>
+            <br>
+            <div class="profile-links">
+
+                <a href="https://www.linkedin.com/in/andrewgoffinet/" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://orcid.org/0009-0007-9829-8763" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-orcid"></i> ORCID
+                </a>
+                <a href="https://scholar.google.com/citations?user=HxaHzD0AAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-google-scholar"></i> Google Scholar
+                </a>
+                <a href="https://www.inaturalist.org/people/4003437"
+                    target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-leaf"></i> iNaturalist
+                </a>
+                <a href="papers/Goffinet_CV.pdf" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-file-pdf"></i> CV
+                </a> </div>
+            <br>
+        </div>
+
+        <div class="right">
+             <div class="research-images">
+                 <figure>
+                    <img src="images/me.jpg" alt= "me holding a stanhopea orchid">
+                    <figcaption>
+                        Me, holding a <i>Stanhopea</i> sp. orchid that I have cultivated. </figcaption></figure>
+                <figure>
+                    <img src="images/gryll.jpg" alt="Grylloblattid in a container">
+                    <figcaption>                            
+                        Potentially my favorite insect sighting, a grylloblattid from the Sierra.  </figcaption></figure>
+       </div> </div></div>
+<footer class="footer">
+    </footer>
+</body>
+</html>
+
